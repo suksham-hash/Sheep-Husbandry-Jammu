@@ -1,2 +1,5 @@
 # Exclude all PDF files from version control
 *.pdf
+
+# Exclude large binary executables
+cloudflared-windows-amd64.exe
