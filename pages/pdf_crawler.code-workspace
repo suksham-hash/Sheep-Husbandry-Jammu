@@ -1,0 +1,15 @@
+{
+    "folders": 
+    [
+		{
+			"path": "../../pdf_crawler"
+		},
+		{
+			"path": ".."
+		}
+	],
+    "settings": 
+    {
+        "liveServer.settings.multiRootWorkspaceName": "gov-web"
+    }
+}

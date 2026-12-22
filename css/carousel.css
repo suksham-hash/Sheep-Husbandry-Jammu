@@ -1,0 +1,339 @@
+/* =========================================================
+   1. HERO BANNER SLIDER (#bannerSlider) — GIGW / WCAG 2.1 AA
+   ========================================================= */
+.banner-wrapper {
+  position: relative;
+  width: 100%;
+  background-color: #111111;
+  overflow: hidden;
+}
+
+.banner-slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.banner-slider .carousel-item img {
+  height: 430px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 991.98px) {
+  .banner-slider .carousel-item img {
+    height: 310px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .banner-slider .carousel-item img {
+    height: 210px;
+  }
+}
+
+/* Prev / Next Arrows */
+.banner-slider .slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 15;
+  width: 40px;
+  height: 48px;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.15s ease;
+}
+
+.banner-slider .slider-arrow:hover,
+.banner-slider .slider-arrow:focus-visible {
+  background-color: var(--gov-blue, #1f4e9c);
+  color: #ffffff;
+}
+
+.banner-slider .slider-prev {
+  left: 0;
+}
+
+.banner-slider .slider-next {
+  right: 0;
+}
+
+/* Bottom-Right Dots Bar (Overrides Bootstrap .carousel-indicators) */
+.banner-slider .slider-dots {
+  left: auto;
+  right: 52px;
+  bottom: 14px;
+  z-index: 16;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 8px 12px;
+  height: 32px;
+}
+
+.banner-slider .slider-dots [data-bs-target] {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+  background-color: rgba(255, 255, 255, 0.4);
+  opacity: 1;
+  margin: 0;
+  padding: 0;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.banner-slider .slider-dots [data-bs-target].active {
+  background-color: #ffffff;
+  transform: scale(1.15);
+}
+
+/* Bottom-Right GIGW Pause / Play Button */
+.banner-slider .slider-playpause {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 16;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background-color: var(--gov-blue, #1f4e9c);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.15s ease;
+}
+
+.banner-slider .slider-playpause:hover,
+.banner-slider .slider-playpause:focus-visible {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* WCAG 2.1 AA Keyboard Focus Ring */
+.banner-wrapper button:focus-visible,
+.carousel-wrapper a:focus-visible,
+.carousel-wrapper button:focus-visible {
+  outline: 2px solid #ffbf00 !important;
+  outline-offset: 2px;
+}
+
+/* High Contrast Mode — Banner Slider */
+body.high-contrast .banner-wrapper {
+  background-color: #000000 !important;
+  border-bottom: 1px solid #444444;
+}
+
+body.high-contrast .banner-slider .carousel-item img {
+  filter: grayscale(100%) contrast(115%);
+}
+
+body.high-contrast .banner-slider .slider-arrow {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border: 1px solid #ffff00;
+}
+
+body.high-contrast .banner-slider .slider-arrow:hover,
+body.high-contrast .banner-slider .slider-arrow:focus-visible {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+  border: 1px solid #ffff00;
+}
+
+body.high-contrast .banner-slider .slider-dots {
+  background-color: #000000 !important;
+  border: 1px solid #555555;
+}
+
+body.high-contrast .banner-slider .slider-dots [data-bs-target] {
+  background-color: #ffff00 !important;
+  border-color: #ffff00 !important;
+}
+
+body.high-contrast .banner-slider .slider-dots [data-bs-target].active {
+  background-color: #ffff00 !important;
+  border-color: #ffff00 !important;
+}
+
+body.high-contrast .banner-slider .slider-playpause {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+}
+
+/* =========================================================
+   2. GOVERNMENT LOGOS CAROUSEL (#flexCarousel)
+   ========================================================= */
+.carousel-wrapper {
+  background-color: #f4f4f4;
+  border-top: 1px solid #dcdcdc;
+  border-bottom: 1px solid #dcdcdc;
+  padding: 14px 0;
+}
+
+#flexCarousel.flexslider.carousel {
+  position: relative;
+  padding: 0 42px;
+}
+
+#flexCarousel .flex-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+#flexCarousel .slides {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  transition: transform 0.4s ease;
+}
+
+#flexCarousel .slides > li {
+  flex: 0 0 auto;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+#flexCarousel .slides > li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 145px;
+  padding: 6px 8px;
+  background-color: transparent;
+  border: none;
+}
+
+#flexCarousel .slides > li img {
+  width: 100%;
+  max-width: 205px;
+  max-height: 145px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 575.98px) {
+  #flexCarousel .slides > li a {
+    min-height: 95px;
+  }
+
+  #flexCarousel .slides > li img {
+    max-height: 90px;
+  }
+}
+
+@media (max-width:440px){
+    #flexCarousel .slides > li img {
+    max-height: 100%;
+  }
+}
+
+#flexCarousel .flex-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 34px;
+  height: 44px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+#flexCarousel .flex-nav-btn:hover,
+#flexCarousel .flex-nav-btn:focus-visible {
+  background-color: var(--gov-blue, #1f4e9c);
+  border-color: var(--gov-blue, #1f4e9c);
+  color: #ffffff;
+}
+
+#flexCarousel .flex-prev {
+  left: 0;
+}
+
+#flexCarousel .flex-next {
+  right: 0;
+}
+
+#flexCarousel .flex-pauseplay {
+  position: absolute;
+  right: 0;
+  bottom: -14px;
+  z-index: 11;
+  width: 28px;
+  height: 24px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+#flexCarousel .flex-pauseplay:hover,
+#flexCarousel .flex-pauseplay:focus-visible {
+  background-color: var(--gov-blue, #1f4e9c);
+  border-color: var(--gov-blue, #1f4e9c);
+  color: #ffffff;
+}
+
+/* High Contrast Mode — Government Logos Carousel */
+body.high-contrast .carousel-wrapper {
+  background-color: #000000 !important;
+  border-top: 1px solid #555555 !important;
+  border-bottom: 1px solid #555555 !important;
+}
+
+body.high-contrast #flexCarousel .slides > li a {
+  background-color: #ffff00 !important;
+  border: none !important;
+}
+
+body.high-contrast #flexCarousel .flex-nav-btn,
+body.high-contrast #flexCarousel .flex-pauseplay {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border: 1px solid #ffff00 !important;
+}
+
+body.high-contrast #flexCarousel .flex-nav-btn:hover,
+body.high-contrast #flexCarousel .flex-nav-btn:focus-visible,
+body.high-contrast #flexCarousel .flex-pauseplay:hover,
+body.high-contrast #flexCarousel .flex-pauseplay:focus-visible {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-slider .slides,
+  #flexCarousel .slides {
+    transition: none !important;
+  }
+}
+

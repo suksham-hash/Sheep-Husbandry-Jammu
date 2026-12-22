@@ -1,0 +1,1160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Official portal of the Directorate of Sheep Husbandry, Jammu, Government of Jammu and Kashmir — schemes, veterinary services, tenders, RTI, and citizen charter." />
+    <meta name="keywords"
+        content="Sheep Husbandry Jammu, Directorate of Sheep Husbandry, Jammu and Kashmir, Livestock, Wool, Schemes, RTI" />
+    <link rel="icon" href="./assets/images/emblem-dark.png" type="image/png" />
+    <title>Sheep Husbandry Department Jammu — Government of Jammu and Kashmir</title>
+
+    <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <!-- Open Sans (Standard GIGW / UXDT Font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <!-- Custom Header CSS -->
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/carousel.css" />
+    <!-- Welcome & Leadership Section CSS -->
+    <link rel="stylesheet" href="./css/welcome-section.css" />
+    <!-- Updates Tabs & Important Links CSS -->
+    <link rel="stylesheet" href="./css/updates-links.css" />
+    <!-- Subpage & Back-to-Top CSS -->
+    <link rel="stylesheet" href="./css/subpage.css" />
+    <!-- Footer CSS -->
+    <link rel="stylesheet" href="./css/footer.css" />
+</head>
+
+<body class="bg-light">
+    <!-- Page Loader -->
+    <div id="govPageLoader" class="gov-page-loader">
+        <div class="d-flex align-items-center justify-content-center">
+            <div class="spinner-border" role="status" style="width: 3rem; height: 3rem;">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEADER START ================= -->
+    <noscript>
+        <div class="bg-warning text-dark text-center py-1 px-2 small fw-semibold border-bottom">
+            JavaScript is required for interactive accessibility features. Kindly enable JavaScript in your browser.
+        </div>
+    </noscript>
+    <a href="#main-content" class="visually-hidden-focusable gov-skip-mobile d-lg-none">Skip to main content</a>
+    <header class="gov-header bg-white" role="banner">
+
+        <!-- 1. TOP UTILITY / ACCESSIBILITY BAR -->
+        <div class="gov-topbar bg-white border-bottom">
+            <div class="container">
+                <div class="d-flex flex-column flex-lg-row align-items-stretch justify-content-between">
+
+                    <!-- Left: Government of Jammu and Kashmir Identity -->
+                    <div class="gov-identity notranslate d-flex align-items-stretch justify-content-center justify-content-lg-start"
+                        translate="no">
+                        <span lang="hi"
+                            class="d-flex align-items-center text-decoration-none text-dark fw-semibold pe-2 border-end">
+                            जम्मू और कश्मीर सरकार
+                        </span>
+                        <span
+                            class="d-flex align-items-center text-decoration-none text-dark fw-semibold px-2 border-end">
+                            GOVERNMENT OF JAMMU AND KASHMIR
+                        </span>
+
+                        <span lang="ur" dir="rtl"
+                            class="d-flex align-items-center text-decoration-none text-dark fw-semibold ps-2">
+                            حکومت جموں و کشمیر
+                        </span>
+                    </div>
+
+                    <!-- Right: Accessibility & Utility Controls -->
+                    <ul
+                        class="gov-utilities list-unstyled d-flex align-items-stretch justify-content-center flex-wrap mb-0">
+                        <!-- Skip to Main Content -->
+                        <li class="d-none d-lg-flex align-items-center border-start">
+                            <a href="#main-content" class="util-link text-decoration-none text-dark fw-semibold px-3">
+                                SKIP TO MAIN CONTENT
+                            </a>
+                        </li>
+
+                        <!-- Search Toggle (Bootstrap Collapse) -->
+                        <li class="d-flex align-items-center border-start util-search-item">
+                            <button type="button" id="searchToggleBtn" class="btn util-btn rounded-0"
+                                data-bs-toggle="collapse" data-bs-target="#goiSearchBox" aria-expanded="false"
+                                aria-controls="goiSearchBox" aria-label="Toggle Site Search" title="Site Search">
+                                <i class="bi bi-search" aria-hidden="true"></i>
+                            </button>
+                            <!-- GOI Search Box (Bootstrap Collapse + Input Group) -->
+                            <div id="goiSearchBox" class="collapse goi-search-popover" role="search">
+                                <form action="./pages/search.html" method="get" class="input-group goi-search-form">
+                                    <label for="goiSearchInput" class="visually-hidden">Search this website</label>
+                                    <input type="search" id="goiSearchInput" name="q"
+                                        class="form-control form-control-sm rounded-0 shadow-none border-0"
+                                        placeholder="GOI search" autocomplete="off" />
+                                    <button type="submit" class="btn btn-sm rounded-0 goi-search-submit"
+                                        aria-label="Search">
+                                        <i class="bi bi-search" aria-hidden="true"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </li>
+
+                        <!-- Accessibility Dropdown (Bootstrap Dropdown) -->
+                        <li class="dropdown d-flex align-items-center border-start">
+                            <button type="button" class="btn util-btn rounded-0" data-bs-toggle="dropdown"
+                                data-bs-display="static" aria-expanded="false" aria-label="Accessibility Options"
+                                title="Accessibility Options" data-bs-auto-close="outside">
+                                <span class="tt-icon" aria-hidden="true"><strong>T</strong><small>T</small></span>
+                            </button>
+                            <ul class="dropdown-menu rounded-0 p-0 gov-compact-dropdown"
+                                aria-label="Font size and contrast controls">
+                                <li><button type="button" class="dropdown-item gov-font-btn" data-font="increase"
+                                        title="Increase font size">A+</button></li>
+                                <li><button type="button" class="dropdown-item gov-font-btn" data-font="reset"
+                                        title="Reset font size">A</button></li>
+                                <li><button type="button" class="dropdown-item gov-font-btn" data-font="decrease"
+                                        title="Decrease font size">A-</button></li>
+                                <li><button type="button" id="contrastToggleBtn" class="dropdown-item gov-contrast-btn"
+                                        data-contrast-toggle="true" aria-pressed="false"
+                                        title="High Contrast">A</button></li>
+                            </ul>
+                        </li>
+
+                        <!-- Social Media Dropdown (Bootstrap Dropdown) -->
+                        <li class="dropdown d-flex align-items-center border-start">
+                            <button type="button" class="btn util-btn rounded-0" data-bs-toggle="dropdown"
+                                data-bs-display="static" aria-expanded="false" aria-label="Social Media Links"
+                                title="Social Media" data-bs-auto-close="outside">
+                                <img src="./assets/images/ico-social.png" class="ico-social-img"
+                                    alt="Social Media Links" />
+                            </button>
+                            <ul class="dropdown-menu rounded-0 p-0 gov-compact-dropdown gov-social-dropdown"
+                                aria-label="Social Media Links">
+                                <li><a class="dropdown-item" href="./pages/contact-us.html#social-media"
+                                        aria-label="Facebook" title="Facebook — Official Social Media Channels"><img
+                                            src="./assets/images/ico-facebook.png" class="gov-social-icon"
+                                            alt="Facebook" /></a></li>
+                                <li><a class="dropdown-item" href="./pages/contact-us.html#social-media"
+                                        aria-label="Twitter" title="Twitter / X — Official Social Media Channels"><img
+                                            src="./assets/images/ico-twitter.png" class="gov-social-icon"
+                                            alt="Twitter" /></a></li>
+                                <li><a class="dropdown-item" href="./pages/contact-us.html#social-media"
+                                        aria-label="YouTube" title="YouTube — Official Social Media Channels"><img
+                                            src="./assets/images/ico-youtube.png" class="gov-social-icon"
+                                            alt="YouTube" /></a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Sitemap -->
+                        <li class="d-flex align-items-center border-start">
+                            <a href="./pages/sitemap.html" class="btn util-btn rounded-0" aria-label="Sitemap"
+                                title="Sitemap">
+                                <img src="./assets/images/ico-sitemap.png" class="img-fluid" alt="Sitemap">
+                            </a>
+                        </li>
+
+                        <!-- Language Switcher -->
+                        <li class="d-flex align-items-center border-start ps-2">
+                            <label for="langSelect" class="visually-hidden">Select Language</label>
+                            <select id="langSelect" class="form-select form-select-sm gov-lang-select notranslate"
+                                translate="no" aria-label="Language" title="Select Language">
+                                <option value="en" selected>English</option>
+                                <option value="hi">हिन्दी</option>
+                                <option value="ur">اردو</option>
+                            </select>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. MIDDLE BRANDING HEADER -->
+        <div class="gov-brandbar bg-white py-2">
+            <div class="container position-relative">
+
+                <div class="d-flex align-items-center justify-content-between gap-3">
+                    <!-- Left: National Emblem + Department Title -->
+                    <h2 class="logo">
+                        <a href="index.html" title="Home" rel="home" class="header__logo notranslate" id="logo"
+                            translate="no">
+                            <img src="./assets/images/emblem-dark.png" data-normal-src="./assets/images/emblem-dark.png"
+                                data-contrast-src="./assets/images/emblem-light.png" class="national_emblem"
+                                alt="State Emblem of India">
+                            <em>
+                                <span lang="hi">भेड़ पालन विभाग जम्मू</span>
+                                <span>Sheep Husbandry Department Jammu</span>
+                                <span lang="ur" dir="rtl">محکمہ بھیڑ پروری جموں</span>
+                            </em>
+                        </a>
+                    </h2>
+
+                    <!-- Right: Swachh Bharat Logo + Mobile Hamburger -->
+                    <div class="d-flex align-items-center gap-2">
+                        <a href="https://swachhbharatmission.gov.in/" target="_blank" rel="noopener noreferrer"
+                            class="swachh-logo d-none d-md-block"
+                            title="Swachh Bharat, External link that opens in a new window">
+                            <img src="./assets/images/swach-bharat.png"
+                                data-normal-src="./assets/images/swach-bharat.png"
+                                data-contrast-src="./assets/images/swach-bharat-y.png" alt="Swachh Bharat"
+                                class="img-fluid" />
+                        </a>
+
+                        <!-- Mobile / Tablet Hamburger Toggle -->
+                        <button type="button" id="mobileMenuToggle"
+                            class="btn border-0 p-1 fs-2 lh-1 text-dark d-lg-none" data-bs-toggle="collapse"
+                            data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false"
+                            aria-label="Toggle Navigation Menu">
+                            <i class="bi bi-list" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 3. PRIMARY NAVIGATION BAR (Bootstrap Navbar) -->
+        <nav class="navbar navbar-expand-lg gov-navbar p-0" aria-label="Primary Navigation">
+            <div class="container">
+                <div class="collapse navbar-collapse" id="mainNavCollapse">
+
+                    <ul class="navbar-nav align-items-lg-stretch flex-lg-grow-1">
+                        <!-- Home Icon -->
+                        <li class="nav-item">
+                            <a href="./index.html" class="nav-link nav-home-link" aria-label="Home">
+                                <i class="bi bi-house-door-fill" aria-hidden="true"></i>
+                            </a>
+                        </li>
+
+                        <!-- About Us -->
+                        <li class="nav-item dropdown">
+                            <a href="./pages/about-the-department.html" class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false" data-bs-auto-close="outside">About
+                                Us</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./pages/about-the-department.html">About The
+                                        Department</a></li>
+                                <li><a class="dropdown-item" href="./pages/who-is-who.html">Who's Who</a></li>
+                                <li><a class="dropdown-item" href="./pages/history.html">History</a></li>
+                                <li><a class="dropdown-item" href="./pages/organizational-chart.html">Organizational
+                                        Chart</a></li>
+                                <li><a class="dropdown-item" href="./pages/achievements.html">Achievements</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Media -->
+                        <li class="nav-item dropdown">
+                            <a href="./pages/photo-gallery.html" class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false" data-bs-auto-close="outside">Media</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./pages/photo-gallery.html">Photo Gallery</a></li>
+                            </ul>
+                        </li>
+                        <!-- Portals -->
+                        <li class="nav-item dropdown">
+                            <a href="https://shebox.wcd.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-bs-auto-close="outside">Portals</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="https://shebox.wcd.gov.in/" target="_blank" rel="noopener noreferrer">SHe-Box<span class="visually-hidden"> (opens in a new window)</span></a></li>
+                                <li><a class="dropdown-item" href="https://egazette.gov.in/(S(shvaeksup3fa4xiprocx05hs))/default.aspx" target="_blank" rel="noopener noreferrer">e-Gazette of India<span class="visually-hidden"> (opens in a new window)</span></a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Governance -->
+                        <li class="nav-item dropdown">
+                            <a href="./pages/tenders.html" class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"
+                                data-bs-auto-close="outside">Governance</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./pages/tenders.html">Tenders</a></li>
+                                <li><a class="dropdown-item" href="./pages/schemes.html">Schemes</a></li>
+                                <li><a class="dropdown-item" href="./pages/bills.html">Bills</a></li>
+                                <li><a class="dropdown-item" href="./pages/rules-and-policies.html">Rules</a></li>
+                                <li class="dropend gov-subdropdown">
+                                    <button type="button"
+                                        class="dropdown-item dropdown-toggle gov-submenu-toggle d-flex align-items-center justify-content-between"
+                                        data-bs-toggle="dropdown" aria-expanded="false"
+                                        data-bs-auto-close="outside">Policies</button>
+                                    <ul class="dropdown-menu gov-submenu gov-nested-submenu rounded-0 border-0 m-0 py-0">
+                                        <li><a class="dropdown-item" href="./pages/breeding-policy.html">Breeding Policy</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- RTI -->
+                        <li class="nav-item">
+                            <a href="./pages/rti.html" class="nav-link">RTI</a>
+                        </li>
+
+                        <!-- Citizen Charter -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="./assets/docs/citizen-charter.pdf" target="_blank"
+                                rel="noopener noreferrer"
+                                title="Citizen Charter (PDF, 1.6 MB) — External file that opens in a new window">Citizen
+                                Charter<span class="visually-hidden"> (PDF, 1.6 MB, opens in a new window)</span></a>
+                        </li>
+
+                        <!-- Services -->
+                        <li class="nav-item dropdown">
+                            <a href="./pages/veterinary-services.html" class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"
+                                data-bs-auto-close="outside">Services</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./pages/veterinary-services.html">Veterinary Services</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Roadmap -->
+                        <li class="nav-item dropdown">
+                            <a href="./pages/activities.html" class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"
+                                data-bs-auto-close="outside">Roadmap</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./pages/activities.html">Activities</a></li>
+                                <li><a class="dropdown-item" href="./pages/future_strategies.html">Future Strategies</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Downloads -->
+                        <li class="nav-item dropdown">
+                            <a href="./assets/docs/sheep%20calendar.docx" download="sheep calendar.docx"
+                                class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false" data-bs-auto-close="outside">Downloads</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./assets/docs/sheep%20calendar.docx"
+                                        download="sheep calendar.docx"
+                                        title="Download Sheep Calendar (DOCX, 820 KB)">Sheep Calendar<span
+                                            class="visually-hidden"> (DOCX, 820 KB)</span></a></li>
+                                <li><a class="dropdown-item" href="./pages/orders.html">Orders</a></li>
+                                <li><a class="dropdown-item" href="./pages/seniority-list.html">Seniority List</a></li>
+                                <li><a class="dropdown-item" href="./pages/beneficiaries.html">List of Beneficiaries</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Grievance (XL desktop & mobile; moves into More on LG) -->
+                        <li class="nav-item d-lg-none d-xl-block">
+                            <a href="./pages/grievances.html" class="nav-link">Grievance</a>
+                        </li>
+
+                        <!-- Mobile-only extra items (shown inside "More" bar on Desktop) -->
+                        <li class="nav-item dropdown d-lg-none">
+                            <a href="./pages/lok-sabha.html" class="nav-link dropdown-toggle" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false" data-bs-auto-close="outside">Parliament
+                                Q &amp; A</a>
+                            <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                                <li><a class="dropdown-item" href="./pages/lok-sabha.html">Lok Sabha</a></li>
+                                <li><a class="dropdown-item" href="./pages/rajya-sabha.html">Rajya Sabha</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item d-lg-none">
+                            <a href="./pages/important-links.html" class="nav-link">Important Links</a>
+                        </li>
+                        <li class="nav-item d-lg-none">
+                            <a href="./pages/contact-us.html" class="nav-link">Contact Us</a>
+                        </li>
+                    </ul>
+
+                    <!-- Desktop Right: Solid Black "More" Button -->
+                    <button type="button" id="moreMenuBtn"
+                        class="btn gov-more-btn rounded-0 d-none d-lg-inline-flex align-items-center gap-2 ms-lg-auto"
+                        data-bs-toggle="collapse" data-bs-target="#moreMenuDrawer" aria-expanded="false"
+                        aria-controls="moreMenuDrawer">
+                        <span>More</span>
+                        <i class="bi bi-list" aria-hidden="true"></i>
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- Desktop Expandable Black "More" Secondary Bar -->
+        <div class="collapse gov-more-drawer" id="moreMenuDrawer">
+            <div class="container d-none d-lg-block">
+                <ul class="nav align-items-center">
+                    <li class="nav-item d-xl-none">
+                        <a href="./pages/grievances.html" class="nav-link gov-more-link">Grievance</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="./pages/lok-sabha.html" class="nav-link dropdown-toggle gov-more-link" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false" data-bs-auto-close="outside">Parliament Q
+                            &amp; A</a>
+                        <ul class="dropdown-menu gov-submenu rounded-0 border-0 m-0 py-0">
+                            <li><a class="dropdown-item" href="./pages/lok-sabha.html">Lok Sabha</a></li>
+                            <li><a class="dropdown-item" href="./pages/rajya-sabha.html">Rajya Sabha</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./pages/important-links.html" class="nav-link gov-more-link">Important Links</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./pages/contact-us.html" class="nav-link gov-more-link">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </header>
+    <!-- ================= HEADER END ================= -->
+
+
+
+
+    <!-- Skip-link target -->
+    <main id="main-content" tabindex="-1">
+        <h1 class="visually-hidden">Sheep Husbandry Department Jammu — Government of Jammu and Kashmir</h1>
+        <!--Carousel Section 1 (Bootstrap 5 Carousel)-->
+        <section class="banner-wrapper" aria-label="Banner Carousel">
+            <div id="bannerSlider" class="carousel slide banner-slider" data-bs-ride="carousel" data-bs-interval="5000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./assets/home-assets/carousel/banner.png" class="d-block w-100"
+                            alt="Sheep Husbandry Department Jammu — Livestock Development and Wool Production">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/home-assets/carousel/banner-2.png" class="d-block w-100"
+                            alt="Highland Pastoral and Alpine Sheep Rearing in Jammu and Kashmir">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/home-assets/carousel/banner-3.png" class="d-block w-100"
+                            alt="Veterinary Care, Breed Improvement and Farmer Welfare Schemes">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/home-assets/carousel/banner-1.png" class="d-block w-100"
+                            alt="Directorate of Sheep Husbandry Jammu — Empowering Rural and Nomadic Communities">
+                    </div>
+                </div>
+
+                <button type="button" class="slider-arrow slider-prev" data-bs-target="#bannerSlider"
+                    data-bs-slide="prev" aria-label="Previous banner">
+                    <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="slider-arrow slider-next" data-bs-target="#bannerSlider"
+                    data-bs-slide="next" aria-label="Next banner">
+                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                </button>
+
+                <button type="button" class="slider-playpause" aria-label="Pause banner carousel" aria-pressed="false"
+                    title="Pause">
+                    <i class="bi bi-pause-fill" aria-hidden="true"></i>
+                </button>
+
+                <div class="carousel-indicators slider-dots m-0">
+                    <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1 of 4"></button>
+                    <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="1"
+                        aria-label="Slide 2 of 4"></button>
+                    <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="2"
+                        aria-label="Slide 3 of 4"></button>
+                    <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="3"
+                        aria-label="Slide 4 of 4"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= WHAT'S NEW HORIZONTAL MARQUEE START ================= -->
+        <section id="whatsNewBar" class="gov-whatsnew-bar" aria-label="What's New">
+            <div class="container">
+                <div class="gov-whatsnew-inner">
+                    <span class="gov-whatsnew-label">
+                        <i class="bi bi-megaphone-fill" aria-hidden="true"></i>
+                        <span>What's New</span>
+                    </span>
+                    <div id="whatsNewMarquee" class="gov-whatsnew-viewport" dir="ltr">
+                        <div class="gov-whatsnew-track">
+                            <ul class="gov-whatsnew-list">
+                                <!-- Category 1: Orders (4 items + View More) -->
+                                <li class="gov-whatsnew-cat-item">
+                                    <span class="gov-whatsnew-cat">Orders</span>
+                                </li>
+                                <li>
+                                    <a href="./pages/orders.html#order-attendance"
+                                        title="Regularity in office attendance (Dt: 29-10-2026) — Newest">
+                                        <span class="gov-whatsnew-badge">New</span>
+                                        Regularity in office attendance and daily submission of attendance statements
+                                        (Dt: 29-10-2026)
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./assets/docs/rti-pio-list-2023.pdf" target="_blank"
+                                        rel="noopener noreferrer"
+                                        title="Order No. 229-SHDJ of 2023 (PDF, 2.7 MB) — Opens in a new window">
+                                        Order No. 229-SHDJ of 2023: Nomination of 1st Appellate Authority &amp; CPIOs
+                                        under RTI Act 2005 (PDF, 2.7 MB)
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/orders.html">
+                                        Order regarding transfer of field staff — District Jammu &amp; Samba
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/orders.html">
+                                        Order on pension fixation for retired veterinary officers (Dt: 15-09-2026)
+                                    </a>
+                                </li>
+                                <li class="gov-whatsnew-more-item">
+                                    <a href="./pages/orders.html" class="gov-whatsnew-more">
+                                        View More <span class="visually-hidden">Orders</span>
+                                        <i class="bi bi-arrow-right-short" aria-hidden="true"></i>
+                                    </a>
+                                </li>
+
+                                <!-- Category 2: Notifications (4 items + View More) -->
+                                <li class="gov-whatsnew-cat-item">
+                                    <span class="gov-whatsnew-cat">Notifications</span>
+                                </li>
+                                <li>
+                                    <a href="./pages/notifications.html#notif-vaccination"
+                                        title="Vaccination & Deworming Schedule — Newest">
+                                        <span class="gov-whatsnew-badge">New</span>
+                                        Vaccination &amp; Deworming Schedule for Sheep &amp; Goats in Jammu Division
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./assets/docs/central-rti-act-2005.pdf" target="_blank"
+                                        rel="noopener noreferrer"
+                                        title="Central RTI Act 2005 (PDF, 1.1 MB) — Opens in a new window">
+                                        The Right to Information Act, 2005 — Central Gazette Notification (PDF, 1.1 MB)
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/notifications.html">
+                                        Notification on fodder subsidy distribution for migratory breeders
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/notifications.html">
+                                        Notification regarding annual livestock census 2026-27
+                                    </a>
+                                </li>
+                                <li class="gov-whatsnew-more-item">
+                                    <a href="./pages/notifications.html" class="gov-whatsnew-more">
+                                        View More <span class="visually-hidden">Notifications</span>
+                                        <i class="bi bi-arrow-right-short" aria-hidden="true"></i>
+                                    </a>
+                                </li>
+
+                                <!-- Category 3: Seniority Lists (4 items + View More) -->
+                                <li class="gov-whatsnew-cat-item">
+                                    <span class="gov-whatsnew-cat">Seniority Lists</span>
+                                </li>
+                                <li>
+                                    <a href="./pages/seniority-list.html#seniority-pharmacists">
+                                        Final Seniority List of Veterinary Pharmacists / Flock Supervisors — Jammu
+                                        Division
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/seniority-list.html#seniority-stock-assistants">
+                                        Tentative Seniority List of Stock Assistants in Sheep Husbandry Department Jammu
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/seniority-list.html">
+                                        Final Seniority List of Veterinary Officers — Jammu Division
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/seniority-list.html">
+                                        Tentative Seniority List of Field Assistants — Jammu Division
+                                    </a>
+                                </li>
+                                <li class="gov-whatsnew-more-item">
+                                    <a href="./pages/seniority-list.html" class="gov-whatsnew-more">
+                                        View More <span class="visually-hidden">Seniority Lists</span>
+                                        <i class="bi bi-arrow-right-short" aria-hidden="true"></i>
+                                    </a>
+                                </li>
+
+                                <!-- Category 4: Advertisements (4 items + View More) -->
+                                <li class="gov-whatsnew-cat-item">
+                                    <span class="gov-whatsnew-cat">Advertisements</span>
+                                </li>
+                                <li>
+                                    <a href="./pages/advertisements.html#adv-hadp"
+                                        title="Integrated Sheep Development & HADP — Newest">
+                                        <span class="gov-whatsnew-badge">New</span>
+                                        Integrated Sheep Development &amp; HADP Beneficiary Applications — Farmers
+                                        Advisory
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/advertisements.html#adv-camps">
+                                        Awareness &amp; Extension Camp Schedule for Gaddi &amp; Bakerwal Breeders
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/advertisements.html">
+                                        Advertisement for recruitment of Veterinary Pharmacists (2026-27)
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="./pages/advertisements.html">
+                                        Advertisement for sheep farming training program — Gaddi &amp; Bakerwal
+                                    </a>
+                                </li>
+                                <li class="gov-whatsnew-more-item">
+                                    <a href="./pages/advertisements.html" class="gov-whatsnew-more">
+                                        View More <span class="visually-hidden">Advertisements</span>
+                                        <i class="bi bi-arrow-right-short" aria-hidden="true"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button type="button" id="whatsNewToggle" class="gov-whatsnew-toggle"
+                        aria-label="Pause What's New marquee" aria-pressed="false" title="Pause">
+                        <i class="bi bi-pause-fill" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- ================= WHAT'S NEW HORIZONTAL MARQUEE END ================= -->
+
+        <!-- ================= WELCOME & LEADERSHIP SECTION START ================= -->
+        <section class="gov-welcome-section py-4 py-md-5 border-top border-bottom" aria-labelledby="welcomeHeading">
+            <div class="container">
+
+                <!-- 1. WELCOME TO SHEEP HUSBANDRY JAMMU + AIMS & OBJECTIVES -->
+                <div class="gov-editorial-band bg-white border p-3 p-sm-4 p-lg-5 mb-4 mb-md-5">
+                    <div class="row g-4 align-items-stretch">
+                        <!-- Left: Welcome Content -->
+                        <div class="col-12 col-lg-6">
+                            <div class="gov-editorial-card d-flex flex-column h-100 py-1 px-0 px-sm-2">
+                                <span class="gov-editorial-eyebrow">Directorate of Sheep Husbandry, Jammu</span>
+                                <h2 id="welcomeHeading" class="gov-editorial-heading">
+                                    Welcome to <span>Sheep Husbandry Jammu</span>
+                                </h2>
+                                <p class="gov-welcome-body">
+                                    J&amp;K State is ideally suited for rearing of sheep and goats owing to its
+                                    agro-climatic and geo-physical conditions. The pastoral area of state lie both in
+                                    sub-tropical zone of Jammu, temperate, sub-alpines and alpine areas of both Jammu
+                                    and
+                                    Kashmir divisions. Nature which has bestowed this state with high mountains to low
+                                    hills
+                                    and vast meadows, provide enormous scope and excellent atmosphere for sheep and goat
+                                    rearing. The livestock industry plays vital role in the state economy, which has
+                                    been
+                                    major factor for adoption of sheep and goats rearing as a prime occupation by
+                                    Gaddies,
+                                    Bakerwals and also by rural masses of plain belts of Jammu.
+                                </p>
+                                <a href="./pages/history.html" class="gov-card-cta mt-auto">
+                                    Read More
+                                    <span class="visually-hidden"> about Sheep Husbandry Department Jammu</span>
+                                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Right: Aims and Objectives -->
+                        <div class="col-12 col-lg-6">
+                            <div class="gov-editorial-card d-flex flex-column h-100 py-1 px-0 px-sm-2" role="region"
+                                aria-labelledby="aimsHeading">
+                                <span class="gov-editorial-eyebrow">Core Mandate</span>
+                                <h2 id="aimsHeading" class="gov-editorial-heading">
+                                    Aims and <span>Objectives</span>
+                                </h2>
+                                <ul class="gov-aims-list">
+                                    <li>
+                                        <span class="gov-aims-num" aria-hidden="true">01</span>
+                                        <span>To improve the production of wool and mutton both qualitatively and
+                                            quantitatively so as to improve the socio-economic status of sheep rearing
+                                            communities on one hand and to meet the demand of wool and mutton to maximum
+                                            level on other hand by way of extensive cross breeding programme.</span>
+                                    </li>
+                                    <li>
+                                        <span class="gov-aims-num" aria-hidden="true">02</span>
+                                        <span>To study the problems of Sheep Husbandry Sector in respect of feeding,
+                                            management &amp; Disease control and to implement the programmes
+                                            accordingly.</span>
+                                    </li>
+                                    <li>
+                                        <span class="gov-aims-num" aria-hidden="true">03</span>
+                                        <span>Provision of employment generation through Organized Sheep Farming.</span>
+                                    </li>
+                                    <li>
+                                        <span class="gov-aims-num" aria-hidden="true">04</span>
+                                        <span>Improving fodder resources / pasture development.</span>
+                                    </li>
+                                </ul>
+                                <a href="./pages/aims-and-objectives.html" class="gov-card-cta mt-auto">
+                                    View All Objectives
+                                    <span class="visually-hidden"> of Sheep Husbandry Department Jammu</span>
+                                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. LEADERSHIP PORTRAIT SHOWCASE -->
+                <div class="gov-leadership-block mb-0" role="region" aria-labelledby="leadershipHeading">
+                    <div class="gov-section-bar">
+                        <h2 id="leadershipHeading" class="gov-section-title">
+                            Department <span>Leadership</span>
+                        </h2>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+                        <!-- Hon'ble Minister -->
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <article
+                                class="gov-dignitary-card bg-white border h-100 d-flex flex-column text-center gap-3 p-3 p-sm-4">
+                                <div class="gov-dignitary-photo">
+                                    <img src="./assets/home-assets/ministers/Javid-Ahmad.jpeg"
+                                        alt="Shri Javaid Ahmad Dar, Hon'ble Minister for Agriculture Production Department, Government of Jammu and Kashmir"
+                                        width="240" height="250" loading="lazy" />
+                                </div>
+                                <span class="gov-dignitary-badge align-self-center">Hon&rsquo;ble Minister</span>
+                                <div class="d-flex flex-column align-items-center justify-content-center gap-2">
+                                    <h3 class="gov-dignitary-name">Shri Javaid Ahmad Dar</h3>
+                                    <p class="gov-dignitary-dept">
+                                        Agriculture Production Department<br />Government of Jammu &amp; Kashmir
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Principal Secretary -->
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <article
+                                class="gov-dignitary-card bg-white border h-100 d-flex flex-column text-center gap-3 p-3 p-sm-4">
+                                <div class="gov-dignitary-photo">
+                                    <img src="./assets/home-assets/ministers/SHAILENDRAKUMAR.jpg"
+                                        alt="Mr. Shailendra Kumar (IAS), Principal Secretary to Government, Agriculture Production Department"
+                                        width="240" height="250" loading="lazy" />
+                                </div>
+                                <span class="gov-dignitary-badge align-self-center">Principal Secretary to
+                                    Government</span>
+                                <div class="d-flex flex-column align-items-center justify-content-center gap-2">
+                                    <h3 class="gov-dignitary-name">Mr. Shailendra Kumar (IAS)</h3>
+                                    <p class="gov-dignitary-dept">
+                                        Agriculture Production Department<br />Government of Jammu &amp; Kashmir
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Director -->
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <article
+                                class="gov-dignitary-card bg-white border h-100 d-flex flex-column text-center gap-3 p-3 p-sm-4">
+                                <div class="gov-dignitary-photo">
+                                    <img src="./assets/home-assets/ministers/Dr-SYED-MOIN-UL-HAQ.jpg"
+                                        alt="Dr. Syed Moin-ul-Haq, Director, Sheep Husbandry Department Jammu"
+                                        width="240" height="250" loading="lazy" />
+                                </div>
+                                <span class="gov-dignitary-badge align-self-center">Director</span>
+                                <div class="d-flex flex-column align-items-center justify-content-center gap-2">
+                                    <h3 class="gov-dignitary-name">Dr. Syed Moin-ul-Haq</h3>
+                                    <p class="gov-dignitary-dept">
+                                        Sheep Husbandry Department<br />Government of Jammu &amp; Kashmir
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ================= WELCOME & LEADERSHIP SECTION END ================= -->
+
+        <!-- ================= CITIZEN CHARTER & IMPORTANT LINKS START ================= -->
+        <section class="gov-charter-section" aria-labelledby="charterHeading">
+            <div class="container">
+                <div class="row g-4 align-items-stretch">
+                    <!-- Left Column: Citizen Charter -->
+                    <div class="col-lg-8">
+                        <article class="gov-charter-card h-100 d-flex flex-column">
+                            <div class="gov-section-bar">
+                                <h2 id="charterHeading" class="gov-section-title">
+                                    Citizen <span>Charter</span>
+                                </h2>
+                            </div>
+
+                            <h3 class="gov-charter-subhead">VISION</h3>
+                            <p class="gov-charter-text">
+                                Sustainable growth of livestock for ensuring nutritional security, creation of
+                                employment opportunities and economic prosperity of the Union Territory.
+                            </p>
+
+                            <h3 class="gov-charter-subhead">MISSION</h3>
+                            <p class="gov-charter-text">
+                                Genetic up-gradation of local livestock to strengthen and improve livestock productivity
+                                and ensure a disease free livestock product supply chain for the Union Territory.
+                            </p>
+
+                            <h3 class="gov-charter-subhead">OBJECTIVES</h3>
+                            <ol class="gov-charter-list">
+                                <li>Genetic up-gradation of livestock with improved/exotic germ plasm is the main
+                                    activity associated with genetic up-gradation by natural service in small ruminants.
+                                </li>
+                                <li>Development of Sheep sector by laying emphasis on increasing mutton production and
+                                    at the same time stabilizing gains achieved in fine wool production through
+                                    appropriate selection and breeding methods.</li>
+                                <li>Safeguarding the uniqueness of genetic resources in Goat Sector by following the
+                                    policy which is conductive to augmentation of quality Chevon through appropriate
+                                    breeding technologies.</li>
+                                <li>Prevention and Control of animal diseases through intensive vaccination of livestock
+                                    with the ultimate goal to ensure a healthy society and production of disease free
+                                    livestock products.</li>
+                                <li>To ensure survival and propagation of minor livestock species and domestic farm
+                                    species of specific importance to certain areas.</li>
+                                <li>Development of Feed and Fodder resources in order to realize the true potential of
+                                    the improved cross bred livestock.</li>
+                            </ol>
+
+                            <a href="./assets/docs/citizen-charter.pdf" target="_blank" rel="noopener noreferrer"
+                                class="gov-card-cta"
+                                title="View Citizen Charter (PDF, 1.6 MB) — External file that opens in a new window">
+                                View More
+                                <span class="visually-hidden"> — Citizen Charter (PDF, 1.6 MB, opens in a new
+                                    window)</span>
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </article>
+                    </div>
+
+                    <!-- Right Column: Important Links -->
+                    <div class="col-lg-4" style="height: 100%;">
+                        <aside class="gov-implinks-card h-100" aria-labelledby="impLinksHeading">
+                            <div class="gov-section-bar">
+                                <h2 id="impLinksHeading" class="gov-section-title">
+                                    Important <span>Links</span>
+                                </h2>
+                            </div>
+                            <ul class="gov-implinks-list">
+                                <li>
+                                    <a href="https://hadp.jk.gov.in/" target="_blank" rel="noopener noreferrer"
+                                        title="HADP/Kisan Sathi JK Portal, External link that opens in a new window">
+                                        HADP/Kisan Sathi JK Portal
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://jkcip.jk.gov.in/" target="_blank" rel="noopener noreferrer"
+                                        title="JKCIP Portal, External link that opens in a new window">
+                                        JKCIP Portal
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://jkgad.nic.in/" target="_blank" rel="noopener noreferrer"
+                                        title="JK General Administration Department, External link that opens in a new window">
+                                        JK General Administration Department
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://apd.jk.gov.in/" target="_blank" rel="noopener noreferrer"
+                                        title="Agriculture Production Department JK, External link that opens in a new window">
+                                        Agriculture Production Department JK
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://jashf.jk.gov.in/" target="_blank" rel="noopener noreferrer"
+                                        title="Animal/Sheep Husbandry and Fisheries Department JK, External link that opens in a new window">
+                                        Animal/Sheep Husbandry and Fisheries Department JK
+                                        <span class="visually-hidden"> (opens in a new window)</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= CITIZEN CHARTER & IMPORTANT LINKS END ================= -->
+
+        <!-- ================= MASONRY PHOTO GALLERY START ================= -->
+        <section class="gov-gallery-section py-4 py-md-5 border-bottom" aria-labelledby="galleryHeading">
+            <div class="container">
+                <div class="gov-gallery-card bg-white border p-3 p-sm-4">
+                    <div class="gov-section-bar d-flex flex-wrap align-items-center justify-content-between gap-2">
+                        <h2 id="galleryHeading" class="gov-section-title">
+                            Photo <span>Gallery</span>
+                        </h2>
+
+                        <a href="./pages/photo-gallery.html" class="mt-0 align-self-center" id="gallery_btn">
+                            View Gallery
+                            <span class="visually-hidden"> of Sheep Husbandry Department Jammu</span>
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="row g-2 mb-0">
+                        <!-- Left Half: Large Tall Block -->
+                        <div class="col-12 col-lg-6">
+                            <figure
+                                class="gov-gallery-tile gov-gallery-tile-lg position-relative overflow-hidden m-0 h-100">
+                                <img src="./assets/home-assets/carousel/banner.png"
+                                    alt="Sheep Breeding Farms and Livestock Development in Jammu Division"
+                                    class="w-100 h-100 object-fit-cover d-block" loading="lazy" />
+                                <figcaption
+                                    class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-3 py-2 text-white">
+                                    Breeding Farms &amp; Pastures
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Right Half: Nested Bootstrap Masonry Mosaic -->
+                        <div class="col-12 col-lg-6">
+                            <div class="row g-2 h-100">
+                                <!-- Top 2/3 of Right Half -->
+                                <div class="col-12">
+                                    <div class="row g-2 h-100">
+                                        <div class="col-12 col-sm-5">
+                                            <figure
+                                                class="gov-gallery-tile gov-gallery-tile-tall position-relative overflow-hidden m-0 h-100">
+                                                <img src="./assets/home-assets/carousel/banner-2.png"
+                                                    alt="Highland Pastoral and Alpine Migratory Flocks in Jammu and Kashmir"
+                                                    class="w-100 h-100 object-fit-cover d-block" loading="lazy" />
+                                                <figcaption
+                                                    class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-2 py-2 text-white">
+                                                    Migratory Flocks
+                                                </figcaption>
+                                            </figure>
+                                        </div>
+                                        <div class="col-12 col-sm-7">
+                                            <div class="row g-2 h-100">
+                                                <div class="col-12">
+                                                    <figure
+                                                        class="gov-gallery-tile position-relative overflow-hidden m-0">
+                                                        <img src="./assets/home-assets/carousel/banner-3.png"
+                                                            alt="Veterinary Health Camps and Breed Improvement Programmes"
+                                                            class="w-100 h-100 object-fit-cover d-block"
+                                                            loading="lazy" />
+                                                        <figcaption
+                                                            class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-2 py-1 text-white">
+                                                            Veterinary Health Camps
+                                                        </figcaption>
+                                                    </figure>
+                                                </div>
+                                                <div class="col-12 col-sm-6">
+                                                    <figure
+                                                        class="gov-gallery-tile position-relative overflow-hidden m-0">
+                                                        <img src="./assets/home-assets/carousel/banner-1.png"
+                                                            alt="Wool Shearing and Grading Units for Livestock Farmers"
+                                                            class="w-100 h-100 object-fit-cover d-block"
+                                                            loading="lazy" />
+                                                        <figcaption
+                                                            class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-2 py-1 text-white">
+                                                            Wool Units
+                                                        </figcaption>
+                                                    </figure>
+                                                </div>
+                                                <div class="col-12 col-sm-6">
+                                                    <figure
+                                                        class="gov-gallery-tile position-relative overflow-hidden m-0">
+                                                        <img src="./assets/images/inner-banner.jpg"
+                                                            alt="Livestock Farmer Training and Green Grazing Meadows"
+                                                            class="w-100 h-100 object-fit-cover d-block"
+                                                            loading="lazy" />
+                                                        <figcaption
+                                                            class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-2 py-1 text-white">
+                                                            Training
+                                                        </figcaption>
+                                                    </figure>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Bottom 1/3 of Right Half -->
+                                <div class="col-12">
+                                    <div class="row g-2 h-100">
+                                        <div class="col-12 col-sm-8">
+                                            <figure class="gov-gallery-tile position-relative overflow-hidden m-0">
+                                                <img src="./assets/images/inner-banner.jpg"
+                                                    alt="Fodder and Pasture Development across Jammu Division"
+                                                    class="w-100 h-100 object-fit-cover d-block" loading="lazy" />
+                                                <figcaption
+                                                    class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-2 py-1 text-white">
+                                                    Fodder &amp; Pasture Development
+                                                </figcaption>
+                                            </figure>
+                                        </div>
+                                        <div class="col-12 col-sm-4">
+                                            <figure class="gov-gallery-tile position-relative overflow-hidden m-0">
+                                                <img src="./assets/home-assets/carousel/banner-2.png"
+                                                    alt="Department Awareness Drives and Breeder Events"
+                                                    class="w-100 h-100 object-fit-cover d-block" loading="lazy" />
+                                                <figcaption
+                                                    class="gov-gallery-caption position-absolute bottom-0 start-0 end-0 px-2 py-1 text-white">
+                                                    Events
+                                                </figcaption>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ================= MASONRY PHOTO GALLERY END ================= -->
+
+        <!-- ================= GOVERNMENT PORTALS CAROUSEL START ================= -->
+        <section class="carousel-wrapper" aria-labelledby="carouselHeading">
+            <h2 id="carouselHeading" class="visually-hidden">Related Government Portals</h2>
+            <div class="container">
+                <div id="flexCarousel" class="flexslider carousel" role="region" aria-roledescription="carousel"
+                    aria-label="Government Portals">
+                    <ul class="slides">
+                        <li>
+                            <a href="https://www.digitalindia.gov.in/" target="_blank" rel="noopener noreferrer"
+                                title="Digital India, External link that opens in a new window">
+                                <img src="./assets/images/footer/digital-india.png" alt="Digital India" width="200"
+                                    height="150" loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.makeinindia.com/" target="_blank" rel="noopener noreferrer"
+                                title="Make In India, External link that opens in a new window">
+                                <img src="./assets/images/footer/makeinindia.png" alt="Make In India" width="200"
+                                    height="150" loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer"
+                                title="National Portal of India, External link that opens in a new window">
+                                <img src="./assets/images/footer/india-gov.png" alt="National Portal of India"
+                                    width="200" height="150" loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://goidirectory.gov.in/" target="_blank" rel="noopener noreferrer"
+                                title="GOI Web Directory, External link that opens in a new window">
+                                <img src="./assets/images/footer/goidirectory.png" alt="GOI Web Directory" width="200"
+                                    height="150" loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://data.gov.in/" target="_blank" rel="noopener noreferrer"
+                                title="Open Government Data Platform India, External link that opens in a new window">
+                                <img src="./assets/images/footer/data-gov.png" alt="Open Government Data Platform India"
+                                    width="200" height="150" loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.mygov.in/" target="_blank" rel="noopener noreferrer"
+                                title="MyGov Portal, External link that opens in a new window">
+                                <img src="./assets/images/footer/mygov.png" alt="MyGov Portal" width="200" height="150"
+                                    loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://egazette.gov.in/" target="_blank" rel="noopener noreferrer"
+                                title="e-Gazette of India, External link that opens in a new window">
+                                <img src="./assets/images/footer/e-gazette.png" alt="e-Gazette of India" width="200"
+                                    height="150" loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://shebox.wcd.gov.in/" target="_blank" rel="noopener noreferrer"
+                                title="SHe-Box Portal, External link that opens in a new window">
+                                <img src="./assets/images/footer/she-box.png"
+                                    alt="SHe-Box Online Complaint Management System" width="700" height="468"
+                                    loading="lazy" />
+                                <span class="visually-hidden"> (opens in a new window)</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <button type="button" class="flex-nav-btn flex-prev" aria-label="Previous government portals">
+                        <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="flex-nav-btn flex-next" aria-label="Next government portals">
+                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="flex-pauseplay" aria-label="Pause government portals carousel"
+                        aria-pressed="false" title="Pause">
+                        <i class="bi bi-pause-fill" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- ================= GOVERNMENT PORTALS CAROUSEL END ================= -->
+
+    </main>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="gov-back-to-top" aria-label="Back to top" title="Back to top">
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- ================= FOOTER START ================= -->
+    <footer id="sitemap" class="gov-footer w-100" role="contentinfo">
+        <div class="gov-footer-top py-2 text-center">
+            <div class="container">
+                <nav aria-label="Footer Navigation">
+                    <ul
+                        class="gov-footer-links list-unstyled d-flex flex-wrap justify-content-center align-items-center row-gap-1 mb-0">
+                        <li class="d-inline-flex align-items-center"><a href="./pages/website-policies.html">Website
+                                Policies</a></li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/help.html">Help</a></li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/contact-us.html">Contact Us</a>
+                        </li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/terms-and-conditions.html">Terms
+                                and Conditions</a></li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/visitor-analytics.html">Visitor
+                                Analytics</a></li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/faq.html">FAQ</a></li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/disclaimer.html">Disclaimer</a>
+                        </li>
+                        <li class="d-inline-flex align-items-center"><a href="./pages/sitemap.html">Sitemap</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <div class="gov-footer-bottom py-3 text-center">
+            <div class="container">
+                <div class="d-flex flex-column align-items-center justify-content-center gap-1">
+                    <p class="mb-0">
+                        Website Content Managed by
+                        <strong class="text-white">Directorate of Sheep Husbandry, Jammu — Government of Jammu &amp;
+                            Kashmir</strong>
+                    </p>
+                    <p class="gov-footer-meta mb-0">
+                        <span>Official Department Portal</span> &middot;
+                        <strong class="text-white">Last Updated: <time datetime="2026-12-10">10-12-2026</time></strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- ================= FOOTER END ================= -->
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="./js/i18n.js"></script>
+    <script src="./js/header.js"></script>
+    <script src="./js/carousel.js"></script>
+    <script src="./js/whatsnew-marquee.js"></script>
+    <script src="./js/back-to-top.js"></script>
+
+    <script src='./js/page-loader.js'></script>
+</body>
+
+</html>

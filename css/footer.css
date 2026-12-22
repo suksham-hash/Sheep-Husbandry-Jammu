@@ -1,0 +1,92 @@
+/* =========================================================
+   GOVERNMENT FOOTER (UXDT TEMPLATE 5) — GIGW 3.0 / WCAG 2.1 AA
+   ========================================================= */
+.gov-footer {
+  font-family: var(--gov-font, "Open Sans", Arial, Helvetica, sans-serif);
+}
+
+.gov-footer-top {
+  background-color: #2b2b2b;
+  border-top: 3px solid var(--gov-blue, #1f4e9c);
+}
+
+.gov-footer-links li + li::before {
+  content: "|";
+  color: #8c8c8c;
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+.gov-footer-links a {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  color: #ffffff;
+  font-size: 0.875rem;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.gov-footer-links a:hover,
+.gov-footer-links a:focus-visible {
+  color: #ffd1a8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.gov-footer-bottom {
+  background-color: #1c1c1c;
+  border-top: 1px solid #3d3d3d;
+  color: #f0f0f0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.gov-footer-meta {
+  color: #d6d6d6;
+  font-size: 0.82rem;
+}
+
+.gov-footer a:focus-visible {
+  outline: 2px solid #ffbf00 !important;
+  outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .gov-footer-links li + li::before {
+    content: "";
+  }
+
+  .gov-footer-links a {
+    padding: 0.4rem 0.65rem;
+  }
+}
+
+/* ---------- HIGH CONTRAST MODE ---------- */
+body.high-contrast .gov-footer-top {
+  background-color: #000000 !important;
+  border-top: 2px solid #ffff00 !important;
+}
+
+body.high-contrast .gov-footer-links li + li::before,
+body.high-contrast .gov-footer-links a,
+body.high-contrast .gov-footer-bottom strong {
+  color: #ffff00 !important;
+}
+
+body.high-contrast .gov-footer-links a:hover,
+body.high-contrast .gov-footer-links a:focus-visible {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+  text-decoration: none;
+}
+
+body.high-contrast .gov-footer-bottom {
+  background-color: #000000 !important;
+  border-top-color: #555555 !important;
+  color: #ffff00 !important;
+}
+
+body.high-contrast .gov-footer-meta {
+  color: #ffff00 !important;
+}
+

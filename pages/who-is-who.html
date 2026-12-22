@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Official Who's Who directory of Administrative, Directorate, Joint Directorate, Deputy Director, and Sheep & Wool Development Officers of Sheep Husbandry Department, Jammu." />
+    <link rel="icon" href="../assets/images/emblem-dark.png" type="image/png" />
+    <title>Who's Who — Sheep Husbandry Department Jammu</title>
+
+    <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <!-- Open Sans (Standard GIGW / UXDT Font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/subpage.css" />
+</head>
+
+<body class="bg-light" data-root="..">
+    <!-- Page Loader -->
+    <div id="govPageLoader" class="gov-page-loader">
+        <div class="d-flex align-items-center justify-content-center">
+            <div class="spinner-border" role="status" style="width: 3rem; height: 3rem;">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="siteHeader"></div>
+
+    <section class="gov-inner-banner" aria-label="Department Banner">
+        <img src="../assets/images/inner-banner.jpg" alt="Sheep grazing in green pastures of Jammu Division"
+            class="gov-inner-banner-img" width="1024" height="341" />
+    </section>
+
+    <nav class="gov-breadcrumb-bar" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                <li class="breadcrumb-item">About Us</li>
+                <li class="breadcrumb-item active" aria-current="page">Who's Who</li>
+            </ol>
+        </div>
+    </nav>
+
+    <main id="main-content" class="gov-subpage-main" tabindex="-1">
+        <div class="container">
+            <article class="gov-page-card">
+                <h1 class="gov-page-title">Who's Who</h1>
+                <p class="gov-page-lead">
+                    Directory of officers and officials of the Sheep Husbandry Department, Jammu across Administrative,
+                    Directorate, Joint Directorate, Deputy Director, and Sheep &amp; Wool Development Officer levels.
+                </p>
+
+                <!-- Level Filter & Quick Search Toolbar -->
+                <div class="row g-2 align-items-center justify-content-between mb-3">
+                    <div class="col-12 col-lg-auto">
+                        <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter officers by level">
+                            <button type="button" class="btn btn-sm gov-filter-btn active" data-dir-filter="all"
+                                aria-pressed="true">All (42)</button>
+                            <button type="button" class="btn btn-sm gov-filter-btn" data-dir-filter="admin"
+                                aria-pressed="false">Administrative (1)</button>
+                            <button type="button" class="btn btn-sm gov-filter-btn" data-dir-filter="directorate"
+                                aria-pressed="false">Directorate (10)</button>
+                            <button type="button" class="btn btn-sm gov-filter-btn" data-dir-filter="joint"
+                                aria-pressed="false">Joint Directorate (2)</button>
+                            <button type="button" class="btn btn-sm gov-filter-btn" data-dir-filter="deputy"
+                                aria-pressed="false">Deputy Director Level (20)</button>
+                            <button type="button" class="btn btn-sm gov-filter-btn" data-dir-filter="swdo"
+                                aria-pressed="false">S&amp;WDO Level (9)</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <label for="directorySearchInput" class="visually-hidden">Search directory by office, officer, or phone</label>
+                        <input type="search" id="directorySearchInput" class="form-control form-control-sm rounded-0"
+                            placeholder="Filter by office, officer, or phone..." autocomplete="off" />
+                    </div>
+                </div>
+
+                <p id="directoryFilterStatus" class="gov-muted-note mb-2" aria-live="polite">
+                    Showing 42 of 42 officers.
+                </p>
+
+                <div class="table-responsive">
+                    <table id="directoryTable" class="table table-bordered table-striped align-middle gov-table mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">Name of the Office/Organization</th>
+                                <th scope="col">Name of the Officer/Official</th>
+                                <th scope="col">Contact Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Administrative Secretary -->
+                            <tr data-level="admin">
+                                <td>Administrative Secretary, Agriculture Production Department J&amp;K</td>
+                                <td>
+                                    <strong>Mr. Shailendra Kumar (IAS)</strong><br />
+                                    <span class="small">Financial Commissioner (Additional Chief Secretary)</span>
+                                </td>
+                                <td>
+                                    <div><a href="mailto:jk.ps.agri@jk.gov.in" class="gov-contact-link">jk.ps.agri@jk.gov.in</a></div>
+                                    <div><a href="tel:01912564189" class="gov-contact-link">0191-2564189</a> (J)</div>
+                                    <div><a href="tel:01942506251" class="gov-contact-link">0194-2506251</a> (S)</div>
+                                </td>
+                            </tr>
+
+                            <!-- DIRECTORATE LEVEL -->
+                            <tr class="gov-table-group" data-group="directorate">
+                                <th colspan="3" scope="colgroup">Directorate Level</th>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Director, Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Dr. Syed Moin-ul-Haq</strong></td>
+                                <td>
+                                    <div>Fax No. 0191-2470754</div>
+                                    <div>Phone No. <a href="tel:01912470075" class="gov-contact-link">0191-2470075</a></div>
+                                    <div>Mb. <a href="tel:9419186883" class="gov-contact-link">9419186883</a></div>
+                                    <div>email: <a href="mailto:director-shdj@jk.gov.in" class="gov-contact-link">director-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Deputy Director (Central), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Dr. Surinder Gupta</strong></td>
+                                <td><a href="tel:01912474636" class="gov-contact-link">0191-2474636</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Deputy Director (Planning &amp; Statistics), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Mr. Aman Dogra</strong></td>
+                                <td>
+                                    <div><a href="tel:01912470075" class="gov-contact-link">0191-2470075</a> / <a href="tel:9622159452" class="gov-contact-link">9622159452</a></div>
+                                    <div>email: <a href="mailto:shdplanning@gmail.com" class="gov-contact-link">shdplanning@gmail.com</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Deputy Director (Feed &amp; Fodder), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Mr. Chaman Lal</strong></td>
+                                <td><a href="tel:9419854436" class="gov-contact-link">9419854436</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Technical Officer, Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Dr. Nasir Altaf Zarger</strong></td>
+                                <td><a href="tel:9596604921" class="gov-contact-link">9596604921</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Store Officer, Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Dr. Siddharth Mahajan</strong></td>
+                                <td><a href="tel:7780830789" class="gov-contact-link">7780830789</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Publicity Officer, Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Mr. Asheesh Sharma</strong></td>
+                                <td><a href="tel:9419232631" class="gov-contact-link">9419232631</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Accounts Officer, Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Ms. Anita Jamwal</strong></td>
+                                <td><a href="tel:9419788825" class="gov-contact-link">9419788825</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Section Officer (Administration), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Mr. Bishan Dass</strong></td>
+                                <td><a href="tel:9419255804" class="gov-contact-link">9419255804</a>, <a href="tel:6005753130" class="gov-contact-link">6005753130</a></td>
+                            </tr>
+                            <tr data-level="directorate">
+                                <td>Section Officer (Supplies), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Mr. Iftkhar Layaqit Bhatti</strong></td>
+                                <td><a href="tel:6006533621" class="gov-contact-link">6006533621</a></td>
+                            </tr>
+
+                            <!-- JOINT DIRECTORATE LEVEL -->
+                            <tr class="gov-table-group" data-group="joint">
+                                <th colspan="3" scope="colgroup">Joint Directorate Level</th>
+                            </tr>
+                            <tr data-level="joint">
+                                <td>Joint Director (Extension), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Dr. Tara Chand</strong></td>
+                                <td>
+                                    <div><a href="tel:01912473190" class="gov-contact-link">0191-2473190</a>, <a href="tel:9419131950" class="gov-contact-link">9419131950</a></div>
+                                    <div>email: <a href="mailto:jde-shdj@jk.gov.in" class="gov-contact-link">jde-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="joint">
+                                <td>Joint Director (Farms), Sheep Husbandry Department, Jammu</td>
+                                <td><strong>Dr. Sanjeev Kumar</strong></td>
+                                <td>
+                                    <div><a href="tel:01912472564" class="gov-contact-link">0191-2472564</a></div>
+                                    <div>email: <a href="mailto:jdf-shdj@jk.gov.in" class="gov-contact-link">jdf-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+
+                            <!-- DEPUTY DIRECTOR LEVEL -->
+                            <tr class="gov-table-group" data-group="deputy">
+                                <th colspan="3" scope="colgroup">Deputy Director Level</th>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Jammu</td>
+                                <td><strong>Dr. Javeed Iqbal Mir</strong></td>
+                                <td>
+                                    <div><a href="tel:01912477402" class="gov-contact-link">0191-2477402</a>, <a href="tel:9541732028" class="gov-contact-link">9541732028</a></div>
+                                    <div>email: <a href="mailto:dshojammu-shdj@jk.gov.in" class="gov-contact-link">dshojammu-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Samba</td>
+                                <td><strong>Dr. Deepak Kitchloo</strong></td>
+                                <td>
+                                    <div><a href="tel:01923246913" class="gov-contact-link">01923-246913</a>, <a href="tel:9419201481" class="gov-contact-link">9419201481</a></div>
+                                    <div>email: <a href="mailto:dshosamba-shdj@jk.gov.in" class="gov-contact-link">dshosamba-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Kathua</td>
+                                <td><strong>Dr. Ramesh Kumar Manhas</strong></td>
+                                <td>
+                                    <div><a href="tel:01922234755" class="gov-contact-link">01922-234755</a>, <a href="tel:7006486545" class="gov-contact-link">7006486545</a></div>
+                                    <div>email: <a href="mailto:dshokathua-shdj@jk.gov.in" class="gov-contact-link">dshokathua-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Poonch</td>
+                                <td><strong>Dr. Basharat Ahmad Ganai</strong></td>
+                                <td>
+                                    <div><a href="tel:01965220304" class="gov-contact-link">01965-220304</a>, <a href="tel:7006530254" class="gov-contact-link">7006530254</a></div>
+                                    <div>email: <a href="mailto:dshopoonch-shdj@jk.gov.in" class="gov-contact-link">dshopoonch-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Rajouri</td>
+                                <td><strong>Dr. Prithi Pal Sajotra</strong></td>
+                                <td>
+                                    <div><a href="tel:01962263207" class="gov-contact-link">01962-263207</a>, <a href="tel:9906219363" class="gov-contact-link">9906219363</a></div>
+                                    <div>email: <a href="mailto:dshorajouri-shdj@jk.gov.in" class="gov-contact-link">dshorajouri-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Reasi</td>
+                                <td><strong>Dr. Sarfaraz Ahmed</strong></td>
+                                <td>
+                                    <div><a href="tel:01991245612" class="gov-contact-link">01991-245612</a>, <a href="tel:9419174101" class="gov-contact-link">9419174101</a></div>
+                                    <div>email: <a href="mailto:dshoreasi-shdj@jk.gov.in" class="gov-contact-link">dshoreasi-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Udhampur</td>
+                                <td><strong>Dr. Farhat Bashir</strong></td>
+                                <td>
+                                    <div><a href="tel:019922470401" class="gov-contact-link">01992-2470401</a>, <a href="tel:7298152784" class="gov-contact-link">7298152784</a></div>
+                                    <div>email: <a href="mailto:dshoudhampur-shdj@jk.gov.in" class="gov-contact-link">dshoudhampur-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Ramban</td>
+                                <td><strong>Dr. Shabir Ahmad Khan</strong></td>
+                                <td>
+                                    <div><a href="tel:01998295206" class="gov-contact-link">01998-295206</a>, <a href="tel:7006863018" class="gov-contact-link">7006863018</a></div>
+                                    <div>email: <a href="mailto:dshoramban-shdj@jk.gov.in" class="gov-contact-link">dshoramban-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Doda</td>
+                                <td><strong>Dr. Gurjeet Singh</strong></td>
+                                <td>
+                                    <div><a href="tel:01996295167" class="gov-contact-link">01996-295167</a>, <a href="tel:9622893252" class="gov-contact-link">9622893252</a></div>
+                                    <div>email: <a href="mailto:dshododa-shdj@jk.gov.in" class="gov-contact-link">dshododa-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>District Sheep Husbandry Officer, Kishtwar</td>
+                                <td><strong>Dr. Jameel Nasir Vachkoo</strong></td>
+                                <td>
+                                    <div><a href="tel:01995259339" class="gov-contact-link">01995-259339</a>, <a href="tel:9797306164" class="gov-contact-link">9797306164</a></div>
+                                    <div>email: <a href="mailto:dshokishtwar-shdj@jk.gov.in" class="gov-contact-link">dshokishtwar-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Assistant Project Officer, ISD Migratory Project, Jammu/Warwan</td>
+                                <td><strong>Dr. Anil Kumar Kaul</strong></td>
+                                <td>
+                                    <div><a href="tel:01912957908" class="gov-contact-link">0191-2957908</a>, <a href="tel:9419126054" class="gov-contact-link">9419126054</a></div>
+                                    <div>email: <a href="mailto:apojammu-shdj@jk.gov.in" class="gov-contact-link">apojammu-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Assistant Project Officer, ISD Migratory Project, Hiranagar/Bhaderwah</td>
+                                <td><strong>Dr. Jaffer Arfat Qazi</strong></td>
+                                <td>
+                                    <div><a href="tel:7006319706" class="gov-contact-link">7006319706</a></div>
+                                    <div>email: <a href="mailto:apobh-shdj@jk.gov.in" class="gov-contact-link">apobh-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Research Officer, Disease Investigation Laboratory, Kartholi</td>
+                                <td><strong>Dr. Rai Barinder Singh</strong></td>
+                                <td>
+                                    <div><a href="tel:01923290352" class="gov-contact-link">01923-290352</a>, <a href="tel:9419193866" class="gov-contact-link">9419193866</a></div>
+                                    <div>email: <a href="mailto:rokartholi-shdj@jk.gov.in" class="gov-contact-link">rokartholi-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Principal, Sheep &amp; Wool Worker Training Class, Kartholi</td>
+                                <td><strong>Dr. Pritam Manhas</strong></td>
+                                <td>
+                                    <div><a href="tel:01923290584" class="gov-contact-link">01923-290584</a>, <a href="tel:9419125920" class="gov-contact-link">9419125920</a></div>
+                                    <div>email: <a href="mailto:ptckartholi-shdj@jk.gov.in" class="gov-contact-link">ptckartholi-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Deputy Director, Govt. Sheep Breeding &amp; Research Farm, Reasi/Zaban</td>
+                                <td><strong>Dr. Ashish Mahajan</strong></td>
+                                <td>
+                                    <div><a href="tel:01991244127" class="gov-contact-link">01991-244127</a>, <a href="tel:9419170005" class="gov-contact-link">9419170005</a></div>
+                                    <div>email: <a href="mailto:ddreasi-shdj@jk.gov.in" class="gov-contact-link">ddreasi-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Deputy Director, Govt. Sheep Breeding &amp; Research Farm, Billawar/ Sarthal</td>
+                                <td><strong>Dr. Sahil Pangotra</strong></td>
+                                <td>
+                                    <div><a href="tel:9596247077" class="gov-contact-link">9596247077</a></div>
+                                    <div>email: <a href="mailto:ddbillawar-shdj@jk.gov.in" class="gov-contact-link">ddbillawar-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Assistant Director, Govt. Sheep Breeding Farm, Panthal</td>
+                                <td><strong>Dr. Deepanjali Verma</strong></td>
+                                <td>
+                                    <div><a href="tel:01991285504" class="gov-contact-link">01991-285504</a>, <a href="tel:9419142125" class="gov-contact-link">9419142125</a></div>
+                                    <div>email: <a href="mailto:adpanthal-shdj@jk.gov.in" class="gov-contact-link">adpanthal-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Assistant Director, Govt. Sheep Breeding Farm, Thathri</td>
+                                <td><strong>Dr. Azhar Moomin Bichoo</strong></td>
+                                <td>
+                                    <div><a href="tel:9419936786" class="gov-contact-link">9419936786</a></div>
+                                    <div>email: <a href="mailto:adthathri-shdj@jk.gov.in" class="gov-contact-link">adthathri-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Assistant Director, Govt. Sheep Breeding Farm, Balnoi</td>
+                                <td><strong>Dr. Riyaz Ahmad Khan</strong></td>
+                                <td>
+                                    <div><a href="tel:9596075531" class="gov-contact-link">9596075531</a></div>
+                                    <div>email: <a href="mailto:adbalnoi-shdj@jk.gov.in" class="gov-contact-link">adbalnoi-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="deputy">
+                                <td>Assistant Director, Dairy Goat Farm, Rajbagh</td>
+                                <td><strong>Dr. Qazi Najeeb Ahmed</strong></td>
+                                <td>
+                                    <div><a href="tel:9596750899" class="gov-contact-link">9596750899</a></div>
+                                    <div>email: <a href="mailto:adrajbagh-shdj@jk.gov.in" class="gov-contact-link">adrajbagh-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+
+                            <!-- SHEEP & WOOL DEVELOPMENT OFFICER LEVEL -->
+                            <tr class="gov-table-group" data-group="swdo">
+                                <th colspan="3" scope="colgroup">Sheep &amp; Wool Development Officer Level</th>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Bani</td>
+                                <td><strong>Dr. Rahul Dev Digra</strong></td>
+                                <td>
+                                    <div><a href="tel:8492939636" class="gov-contact-link">8492939636</a></div>
+                                    <div>email: <a href="mailto:sdobani-shdj@jk.gov.in" class="gov-contact-link">sdobani-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Kalakote</td>
+                                <td><strong>Dr. Ishfaq Ahmed</strong></td>
+                                <td>
+                                    <div><a href="tel:9596964610" class="gov-contact-link">9596964610</a></div>
+                                    <div>email: <a href="mailto:sdokalakote-shdj@jk.gov.in" class="gov-contact-link">sdokalakote-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Reasi</td>
+                                <td><strong>Dr. Rajat Kalsotra</strong></td>
+                                <td><a href="tel:7006124082" class="gov-contact-link">7006124082</a></td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Mahore</td>
+                                <td>
+                                    <strong>Dr. Rajat Kalsotra</strong><br />
+                                    <span class="small">(Additional Charge)</span>
+                                </td>
+                                <td>
+                                    <div><a href="tel:7006124082" class="gov-contact-link">7006124082</a></div>
+                                    <div>email: <a href="mailto:sdomahore-shdj@jk.gov.in" class="gov-contact-link">sdomahore-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Ramnagar</td>
+                                <td><strong>Dr. Naresh Kumar</strong></td>
+                                <td>
+                                    <div><a href="tel:9419243768" class="gov-contact-link">9419243768</a></div>
+                                    <div>email: <a href="mailto:sdoramnagar-shdj@jk.gov.in" class="gov-contact-link">sdoramnagar-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Banihal</td>
+                                <td><strong>Dr. Basharat Ahmed Malik</strong></td>
+                                <td>
+                                    <div><a href="tel:8492087077" class="gov-contact-link">8492087077</a></div>
+                                    <div>email: <a href="mailto:sdobanihal-shdj@jk.gov.in" class="gov-contact-link">sdobanihal-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Padder</td>
+                                <td><strong>Dr. Arif Riyaz Saroori</strong></td>
+                                <td>
+                                    <div><a href="tel:8803535935" class="gov-contact-link">8803535935</a></div>
+                                    <div>email: <a href="mailto:sdopadder-shdj@jk.gov.in" class="gov-contact-link">sdopadder-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Sheep &amp; Wool Development Officer, Marwah</td>
+                                <td><strong>Dr. Asif Ali Ganai</strong></td>
+                                <td>
+                                    <div><a href="tel:7006681732" class="gov-contact-link">7006681732</a></div>
+                                    <div>email: <a href="mailto:sdomarwah-shdj@jk.gov.in" class="gov-contact-link">sdomarwah-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+                            <tr data-level="swdo">
+                                <td>Fleece Testing Officer, Kartholi</td>
+                                <td><strong>Dr. Nitin Dubey</strong></td>
+                                <td>
+                                    <div><a href="tel:7006087598" class="gov-contact-link">7006087598</a></div>
+                                    <div>email: <a href="mailto:ftokartholi-shdj@jk.gov.in" class="gov-contact-link">ftokartholi-shdj@jk.gov.in</a></div>
+                                </td>
+                            </tr>
+
+                            <tr id="directoryEmptyRow" class="d-none">
+                                <td colspan="3" class="text-center py-3">
+                                    No matching officers found for the selected filter or search term.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+        </div>
+    </main>
+
+        <!-- Back to Top Button -->
+    <button type="button" class="gov-back-to-top" aria-label="Back to top" title="Back to top">
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+
+    <div id="siteFooter"></div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/header.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/directory-filter.js"></script>
+    <script src="../js/back-to-top.js"></script>
+
+    <script src='../js/page-loader.js'></script>
+</body>
+
+</html>
+
+
+
