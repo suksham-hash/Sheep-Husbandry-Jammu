@@ -306,43 +306,22 @@
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
 }
 
-/* Bento / masonry collage grid for the Photo Gallery */
-.gov-gallery-grid {
-  display: grid;
-  gap: 0.5rem;
-}
-
-/* Mobile: single column, uniform height */
-@media (max-width: 767.98px) {
-  .gov-gallery-grid {
-    grid-template-columns: 1fr;
-    grid-auto-rows: 200px;
-  }
-}
-
-/* Desktop: 2 columns x 3 rows, featured tile spans full height */
-@media (min-width: 768px) {
-  .gov-gallery-grid {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(3, 1fr);
-    height: 600px;
-  }
-  .gov-gallery-grid .gov-gallery-tile:first-child {
-    grid-row: span 3;
-  }
-}
-
-.gov-gallery-grid .gov-gallery-tile {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
+/* Uniform tile height for every gallery thumbnail */
+.gov-gallery-tile {
+  height: 114px;
+  background-color: #eef1f4;
+  border: 1px solid transparent;
   border-radius: 0.5rem;
   overflow: hidden;
+  transition: border-color 0.2s ease;
 }
 
-.gov-gallery-tile-lg,
+.gov-gallery-tile-lg {
+  height: 358px;
+}
+
 .gov-gallery-tile-tall {
-  height: 220px;
+  height: 236px;
 }
 
 .gov-gallery-tile:hover {
@@ -371,10 +350,24 @@
 }
 
 @media (max-width: 991.98px) {
-  .gov-gallery-tile,
-  .gov-gallery-tile-lg,
+  .gov-gallery-tile-lg {
+    height: 240px;
+  }
+
   .gov-gallery-tile-tall {
-    height: 180px;
+    height: 220px;
+  }
+
+  .gov-gallery-tile {
+    height: 140px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .gov-gallery-tile-lg,
+  .gov-gallery-tile-tall,
+  .gov-gallery-tile {
+    height: 165px;
   }
 }
 
