@@ -323,19 +323,17 @@
 /* Right half: top section (~73%) + bottom section (~27%) */
 .gov-gallery-right {
   display: grid;
-  grid-template-rows: 73% 27%;
+  grid-template-rows: 3fr 1fr;
   gap: 0.5rem;
   height: 100%;
-  min-height: 0;
 }
 
 /* Right top: Migratory (~47%) | right-group (~53%) */
 .gov-gallery-right-top {
   display: grid;
-  grid-template-columns: 47% 53%;
+  grid-template-columns: 47fr 53fr;
   gap: 0.5rem;
   height: 100%;
-  min-height: 0;
 }
 
 .gov-gallery-right-top .gov-gallery-tile-migratory {
@@ -346,10 +344,9 @@
 /* Right top group: Vet Camps (~40%) | Wool+Training (~60%) */
 .gov-gallery-right-top-right {
   display: grid;
-  grid-template-rows: 40% 60%;
+  grid-template-rows: 2fr 3fr;
   gap: 0.5rem;
   height: 100%;
-  min-height: 0;
 }
 
 .gov-gallery-right-top-right .gov-gallery-tile-vet {
@@ -362,7 +359,6 @@
   grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
   height: 100%;
-  min-height: 0;
 }
 
 .gov-gallery-right-top-bottom .gov-gallery-tile {
@@ -373,10 +369,9 @@
 /* Right bottom: Fodder (~58%) | Events (~42%) */
 .gov-gallery-right-bottom {
   display: grid;
-  grid-template-columns: 58% 42%;
+  grid-template-columns: 58fr 42fr;
   gap: 0.5rem;
   height: 100%;
-  min-height: 0;
 }
 
 .gov-gallery-right-bottom .gov-gallery-tile {
