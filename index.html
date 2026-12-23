@@ -455,8 +455,8 @@
             </div>
         </section>
 
-        <!-- ================= WHAT'S NEW HORIZONTAL MARQUEE START ================= -->
-        <section id="whatsNewBar" class="gov-whatsnew-bar" aria-label="What's New">
+        <!-- ================= WHAT'S NEW HORIZONTAL MARQUEE START (Desktop / Tablet) ================= -->
+        <section id="whatsNewBar" class="gov-whatsnew-bar d-none d-md-block" aria-label="What's New">
             <div class="container" id="marquee-container">
                 <div class="gov-whatsnew-inner">
                     <span class="gov-whatsnew-label">
@@ -616,6 +616,214 @@
             </div>
         </section>
         <!-- ================= WHAT'S NEW HORIZONTAL MARQUEE END ================= -->
+
+        <!-- ================= WHAT'S NEW MOBILE ACCORDION START (Mobile Only) ================= -->
+        <section id="whatsNewMobileSection" class="gov-mobile-updates d-md-none" aria-label="What's New">
+            <div class="container">
+                <div class="accordion gov-mobile-accordion" id="whatsNewAccordion">
+
+                    <!-- 1. Orders -->
+                    <div class="accordion-item gov-mobile-acc-item">
+                        <h2 class="accordion-header" id="mobHeadingOrders">
+                            <button class="accordion-button collapsed gov-mobile-acc-btn" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#mobCollapseOrders" aria-expanded="false"
+                                aria-controls="mobCollapseOrders">
+                                <span>Orders</span>
+                                <svg class="gov-mobile-acc-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2.6"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </h2>
+                        <div id="mobCollapseOrders" class="accordion-collapse collapse"
+                            aria-labelledby="mobHeadingOrders" data-bs-parent="#whatsNewAccordion">
+                            <div class="accordion-body gov-mobile-acc-body">
+                                <ul class="gov-mobile-acc-list">
+                                    <li>
+                                        <a href="./pages/orders.html#order-attendance"
+                                            title="Regularity in office attendance (Dt: 29-10-2026) — Newest">
+                                            <span class="gov-whatsnew-badge">New</span>
+                                            Regularity in office attendance and daily submission of attendance
+                                            statements (Dt: 29-10-2026)
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./assets/docs/rti-pio-list-2023.pdf" target="_blank"
+                                            rel="noopener noreferrer"
+                                            title="Order No. 229-SHDJ of 2023 (PDF, 2.7 MB) — Opens in a new window">
+                                            Order No. 229-SHDJ of 2023: Nomination of 1st Appellate Authority &amp;
+                                            CPIOs under RTI Act 2005 (PDF, 2.7 MB)
+                                            <span class="visually-hidden"> (opens in a new window)</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/orders.html">
+                                            Order regarding transfer of field staff — District Jammu &amp; Samba
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/orders.html">
+                                            Order on pension fixation for retired veterinary officers (Dt: 15-09-2026)
+                                        </a>
+                                    </li>
+                                </ul>
+                                <a href="./pages/orders.html" class="gov-mobile-acc-more">
+                                    VIEW MORE <span class="visually-hidden">Orders</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Notifications -->
+                    <div class="accordion-item gov-mobile-acc-item">
+                        <h2 class="accordion-header" id="mobHeadingNotifications">
+                            <button class="accordion-button collapsed gov-mobile-acc-btn" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#mobCollapseNotifications"
+                                aria-expanded="false" aria-controls="mobCollapseNotifications">
+                                <span>Notifications</span>
+                                <svg class="gov-mobile-acc-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2.6"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </h2>
+                        <div id="mobCollapseNotifications" class="accordion-collapse collapse"
+                            aria-labelledby="mobHeadingNotifications" data-bs-parent="#whatsNewAccordion">
+                            <div class="accordion-body gov-mobile-acc-body">
+                                <ul class="gov-mobile-acc-list">
+                                    <li>
+                                        <a href="./pages/notifications.html#notif-vaccination"
+                                            title="Vaccination & Deworming Schedule — Newest">
+                                            <span class="gov-whatsnew-badge">New</span>
+                                            Vaccination &amp; Deworming Schedule for Sheep &amp; Goats in Jammu Division
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./assets/docs/central-rti-act-2005.pdf" target="_blank"
+                                            rel="noopener noreferrer"
+                                            title="Central RTI Act 2005 (PDF, 1.1 MB) — Opens in a new window">
+                                            The Right to Information Act, 2005 — Central Gazette Notification (PDF, 1.1
+                                            MB)
+                                            <span class="visually-hidden"> (opens in a new window)</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/notifications.html">
+                                            Notification on fodder subsidy distribution for migratory breeders
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/notifications.html">
+                                            Notification regarding annual livestock census 2026-27
+                                        </a>
+                                    </li>
+                                </ul>
+                                <a href="./pages/notifications.html" class="gov-mobile-acc-more">
+                                    VIEW MORE <span class="visually-hidden">Notifications</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Seniority Lists -->
+                    <div class="accordion-item gov-mobile-acc-item">
+                        <h2 class="accordion-header" id="mobHeadingSeniority">
+                            <button class="accordion-button collapsed gov-mobile-acc-btn" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#mobCollapseSeniority" aria-expanded="false"
+                                aria-controls="mobCollapseSeniority">
+                                <span>Seniority Lists</span>
+                                <svg class="gov-mobile-acc-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2.6"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </h2>
+                        <div id="mobCollapseSeniority" class="accordion-collapse collapse"
+                            aria-labelledby="mobHeadingSeniority" data-bs-parent="#whatsNewAccordion">
+                            <div class="accordion-body gov-mobile-acc-body">
+                                <ul class="gov-mobile-acc-list">
+                                    <li>
+                                        <a href="./pages/seniority-list.html#seniority-pharmacists">
+                                            Final Seniority List of Veterinary Pharmacists / Flock Supervisors — Jammu
+                                            Division
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/seniority-list.html#seniority-stock-assistants">
+                                            Tentative Seniority List of Stock Assistants in Sheep Husbandry Department
+                                            Jammu
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/seniority-list.html">
+                                            Final Seniority List of Veterinary Officers — Jammu Division
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/seniority-list.html">
+                                            Tentative Seniority List of Field Assistants — Jammu Division
+                                        </a>
+                                    </li>
+                                </ul>
+                                <a href="./pages/seniority-list.html" class="gov-mobile-acc-more">
+                                    VIEW MORE <span class="visually-hidden">Seniority Lists</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Advertisements -->
+                    <div class="accordion-item gov-mobile-acc-item">
+                        <h2 class="accordion-header" id="mobHeadingAdvertisements">
+                            <button class="accordion-button collapsed gov-mobile-acc-btn" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#mobCollapseAdvertisements"
+                                aria-expanded="false" aria-controls="mobCollapseAdvertisements">
+                                <span>Advertisements</span>
+                                <svg class="gov-mobile-acc-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2.6"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </h2>
+                        <div id="mobCollapseAdvertisements" class="accordion-collapse collapse"
+                            aria-labelledby="mobHeadingAdvertisements" data-bs-parent="#whatsNewAccordion">
+                            <div class="accordion-body gov-mobile-acc-body">
+                                <ul class="gov-mobile-acc-list">
+                                    <li>
+                                        <a href="./pages/advertisements.html#adv-hadp"
+                                            title="Integrated Sheep Development & HADP — Newest">
+                                            <span class="gov-whatsnew-badge">New</span>
+                                            Integrated Sheep Development &amp; HADP Beneficiary Applications — Farmers
+                                            Advisory
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/advertisements.html#adv-camps">
+                                            Awareness &amp; Extension Camp Schedule for Gaddi &amp; Bakerwal Breeders
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/advertisements.html">
+                                            Advertisement for recruitment of Veterinary Pharmacists (2026-27)
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="./pages/advertisements.html">
+                                            Advertisement for sheep farming training program — Gaddi &amp; Bakerwal
+                                        </a>
+                                    </li>
+                                </ul>
+                                <a href="./pages/advertisements.html" class="gov-mobile-acc-more">
+                                    VIEW MORE <span class="visually-hidden">Advertisements</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ================= WHAT'S NEW MOBILE ACCORDION END ================= -->
 
         <!-- ================= WELCOME & LEADERSHIP SECTION START ================= -->
         <section class="gov-welcome-section py-4 py-md-5 border-top border-bottom" aria-labelledby="welcomeHeading">
