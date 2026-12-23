@@ -278,6 +278,11 @@
     padding: 1.75rem 0;
   }
 
+
+  #marquee-container{
+    padding-left:0px;
+  }
+
   .gov-charter-card,
   .gov-implinks-card {
     padding: 1.35rem 1.2rem;

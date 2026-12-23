@@ -24,13 +24,21 @@
   font-size: 0.875rem;
   text-decoration: none;
   line-height: 1.4;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
 }
 
-.gov-footer-links a:hover,
-.gov-footer-links a:focus-visible {
-  color: #ffd1a8;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+#sitemap .gov-footer-links a:hover,
+#sitemap .gov-footer-links a:focus,
+#sitemap .gov-footer-links a:focus-visible,
+#sitemap .gov-footer-links a:active,
+.gov-footer .gov-footer-links a:hover,
+.gov-footer .gov-footer-links a:focus,
+.gov-footer .gov-footer-links a:focus-visible,
+.gov-footer .gov-footer-links a:active {
+  color: #ffffff;
+  opacity: 1;
+  text-decoration: none;
 }
 
 .gov-footer-bottom {
@@ -71,13 +79,21 @@ body.high-contrast .gov-footer-links li + li::before,
 body.high-contrast .gov-footer-links a,
 body.high-contrast .gov-footer-bottom strong {
   color: #ffff00 !important;
+  opacity: 1 !important;
 }
 
-body.high-contrast .gov-footer-links a:hover,
-body.high-contrast .gov-footer-links a:focus-visible {
+body.high-contrast #sitemap .gov-footer-links a:hover,
+body.high-contrast #sitemap .gov-footer-links a:focus,
+body.high-contrast #sitemap .gov-footer-links a:focus-visible,
+body.high-contrast #sitemap .gov-footer-links a:active,
+body.high-contrast .gov-footer .gov-footer-links a:hover,
+body.high-contrast .gov-footer .gov-footer-links a:focus,
+body.high-contrast .gov-footer .gov-footer-links a:focus-visible,
+body.high-contrast .gov-footer .gov-footer-links a:active {
   background-color: #ffff00 !important;
   color: #000000 !important;
   text-decoration: none;
+  opacity: 1 !important;
 }
 
 body.high-contrast .gov-footer-bottom {

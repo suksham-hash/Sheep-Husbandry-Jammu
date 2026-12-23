@@ -50,7 +50,7 @@
 
         <!-- 1. TOP UTILITY / ACCESSIBILITY BAR -->
         <div class="gov-topbar bg-white border-bottom">
-            <div class="container">
+            <div class="container" id="top-headrer-container">
                 <div class="d-flex flex-column flex-lg-row align-items-stretch justify-content-between">
 
                     <!-- Left: Government of Jammu and Kashmir Identity -->
@@ -73,7 +73,7 @@
 
                     <!-- Right: Accessibility & Utility Controls -->
                     <ul
-                        class="gov-utilities list-unstyled d-flex align-items-stretch justify-content-center flex-wrap mb-0">
+                        class="gov-utilities list-unstyled d-flex align-items-stretch justify-content-center mb-0">
                         <!-- Skip to Main Content -->
                         <li class="d-none d-lg-flex align-items-center border-start">
                             <a href="#main-content" class="util-link text-decoration-none text-dark fw-semibold px-3">
@@ -158,9 +158,9 @@
                         </li>
 
                         <!-- Language Switcher -->
-                        <li class="d-flex align-items-center border-start ps-2">
-                            <label for="langSelect" class="visually-hidden">Select Language</label>
-                            <select id="langSelect" class="form-select form-select-sm gov-lang-select notranslate"
+                        <li class="gov-lang-wrap">
+                            <label for="langSelect" class="gov-lang-label">Select Language</label>
+                            <select id="langSelect" class="gov-lang-select notranslate"
                                 translate="no" aria-label="Language" title="Select Language">
                                 <option value="en" selected>English</option>
                                 <option value="hi">हिन्दी</option>
@@ -457,7 +457,7 @@
 
         <!-- ================= WHAT'S NEW HORIZONTAL MARQUEE START ================= -->
         <section id="whatsNewBar" class="gov-whatsnew-bar" aria-label="What's New">
-            <div class="container">
+            <div class="container" id="marquee-container">
                 <div class="gov-whatsnew-inner">
                     <span class="gov-whatsnew-label">
                         <i class="bi bi-megaphone-fill" aria-hidden="true"></i>
