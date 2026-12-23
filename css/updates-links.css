@@ -357,24 +357,6 @@
 
 /* Gallery button responsive visibility (768px breakpoint) */
 @media (max-width: 767.98px) {
-  .gov-gallery-section .gov-section-bar {
-    flex-direction: column !important;
-    align-items: stretch !important;
-    gap: 0.5rem !important;
-  }
-
-  .gov-gallery-section .gov-section-bar::after {
-    width: 100% !important;
-    left: 0 !important;
-    bottom: -1px !important;
-  }
-
-  .gov-gallery-section .gov-section-title {
-    width: 100% !important;
-    text-align: center !important;
-    margin: 0 !important;
-  }
-
   /* Hide top button on mobile; show bottom button only */
   .gov-gallery-btn-top {
     display: none !important;
