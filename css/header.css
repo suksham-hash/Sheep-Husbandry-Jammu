@@ -187,6 +187,7 @@ html[lang="ur"] body {
     background-repeat: no-repeat;
     background-position: right 6px center;
     background-size: 11px 11px;
+    outline:none;
 }
 
 .gov-lang-select:hover {
