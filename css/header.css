@@ -50,12 +50,11 @@ html[lang="ur"] body {
 }
 
 /* ---------- TOP UTILITY BAR ROW: >=1024px ALIGNMENT (scoped, CSS only) ----------
-   Overrides space-between so identity + utilities stay grouped (no huge middle gap).
-   center = equal outer left/right spacing in English (LTR) and Urdu (header stays LTR).
-   gap:10px !important enforces 10px over any inline gap. <1024px / other elements untouched. */
+   Keep identity left and utilities right with space-between; gap:10px is the
+   minimum fallback spacing. <1024px / other elements untouched. */
 @media (min-width: 1024px) {
     .gov-topbar > .container > .d-flex.flex-lg-row {
-        justify-content: center !important;
+        justify-content: space-between !important;
         gap: 10px !important;
     }
 }
