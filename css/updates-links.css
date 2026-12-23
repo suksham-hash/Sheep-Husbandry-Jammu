@@ -307,26 +307,31 @@
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
 }
 
+/* Uniform tile height for every gallery thumbnail */
 .gov-gallery-tile {
-  height: 114px;
+  height: 220px;
   background-color: #eef1f4;
   border: 1px solid transparent;
+  border-radius: 0.5rem;
+  overflow: hidden;
   transition: border-color 0.2s ease;
+}
+
+.gov-gallery-tile-lg,
+.gov-gallery-tile-tall {
+  height: 220px;
 }
 
 .gov-gallery-tile:hover {
   border-color: var(--gov-blue, #1f4e9c);
 }
 
-.gov-gallery-tile-lg {
-  height: 358px;
-}
-
-.gov-gallery-tile-tall {
-  height: 236px;
-}
-
 .gov-gallery-tile img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
   transition: transform 0.3s ease;
 }
 
@@ -343,26 +348,78 @@
 }
 
 @media (max-width: 991.98px) {
-  .gov-gallery-tile-lg {
-    height: 240px;
-  }
-
+  .gov-gallery-tile,
+  .gov-gallery-tile-lg,
   .gov-gallery-tile-tall {
-    height: 220px;
+    height: 180px;
   }
 
-  .gov-gallery-tile {
-    height: 140px;
+  /* Gallery section header: stack heading above button on small screens */
+  .gov-gallery-section .gov-section-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+  }
+
+  .gov-gallery-section .gov-section-title {
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  .gov-gallery-section #gallery_btn {
+    width: 100% !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    align-self: stretch !important;
+    justify-content: center !important;
+    text-align: center !important;
+    display: inline-flex !important;
   }
 }
 
 @media (max-width: 575.98px) {
-
+  .gov-gallery-tile,
   .gov-gallery-tile-lg,
-  .gov-gallery-tile-tall,
-  .gov-gallery-tile {
-    height: 165px;
+  .gov-gallery-tile-tall {
+    height: 160px;
   }
+}
+
+/* Bottom full-width gallery button */
+.gov-gallery-full-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
+  width: 100% !important;
+  margin: 1rem 0 0.25rem !important;
+  padding: 0.62rem 1.35rem !important;
+  background-color: #1f4e9c !important;
+  color: #ffffff !important;
+  font-size: 0.86em !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  text-decoration: none !important;
+  border: 1px solid #1f4e9c !important;
+  border-radius: 0.5rem !important;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gov-gallery-full-btn:hover {
+  background-color: #153a72 !important;
+  border-color: #153a72 !important;
+}
+
+.gov-gallery-full-btn:focus-visible {
+  outline: 3px solid #ffbf00 !important;
+  outline-offset: 2px;
+}
+
+.gov-gallery-full-btn:active {
+  background-color: #0b2a56 !important;
+  border-color: #0b2a56 !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -372,6 +429,19 @@
     transition: none !important;
     transform: none !important;
   }
+}
+
+/* Gallery high contrast */
+body.high-contrast .gov-gallery-full-btn {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border-color: #ffff00 !important;
+}
+
+body.high-contrast .gov-gallery-full-btn:hover,
+body.high-contrast .gov-gallery-full-btn:focus-visible {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
 }
 
 /* ---------- HIGH CONTRAST MODE ---------- */
