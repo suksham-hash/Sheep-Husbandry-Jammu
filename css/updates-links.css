@@ -328,15 +328,16 @@
   }
 }
 
-/* Desktop (991px+): featured tile spans full height on left, 2x3 grid on right */
+/* Desktop (991px+): featured tile spans full height on left (50%), 2x3 grid on right */
 @media (min-width: 991px) {
   .gov-gallery-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-rows: repeat(3, 1fr);
     height: 600px;
   }
   .gov-gallery-grid .gov-gallery-tile:first-child {
-    grid-row: span 3;
+    grid-column: 1 / 3;
+    grid-row: 1 / 4;
   }
 }
 
