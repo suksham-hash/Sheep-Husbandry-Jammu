@@ -303,7 +303,6 @@
 }
 
 .gov-gallery-card {
-  border-top: 4px solid var(--gov-blue, #1f4e9c) !important;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
 }
 
